@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Necesidades Nutricionales en Programadores</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        background: #f4f6f9;
+        color: #333;
+      }
+      header {
+        background: #2563eb;
+        color: white;
+        padding: 15px 30px;
+        display: flex;
+        align-items: center;
+        justify-content: flex-start;
+      }
+      header img {
+        height: 40px;
+        margin-right: 10px;
+        border-radius: 6px;
+      }
+      header h1 {
+        flex: 1;
+        text-align: center;
+        font-size: 1.5rem;
+        margin: 0;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 20px;
+        padding: 30px;
+      }
+      .card {
+        background: white;
+        border-radius: 15px;
+        padding: 15px;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        text-align: center;
+        opacity: 0;
+        transform: translateY(40px);
+        animation: fadeUp 1s ease forwards;
+      }
+      .card img {
+        max-width: 100%;
+        border-radius: 10px;
+        margin-bottom: 10px;
+      }
+      .card:nth-child(1) { animation-delay: 0.2s; }
+      .card:nth-child(2) { animation-delay: 0.4s; }
+      .card:nth-child(3) { animation-delay: 0.6s; }
+      .card:nth-child(4) { animation-delay: 0.8s; }
+      .card:nth-child(5) { animation-delay: 1s; }
+      .card:nth-child(6) { animation-delay: 1.2s; }
+      .card:nth-child(7) { animation-delay: 1.4s; }
+      .card:nth-child(8) { animation-delay: 1.6s; }
+
+      @keyframes fadeUp {
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+      .card:hover {
+        transform: translateY(-8px) scale(1.02);
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+        box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+      }
+      .card h3 {
+        color: #2563eb;
+        margin: 10px 0;
+      }
+      footer {
+        background: #2563eb;
+        color: white;
+        text-align: center;
+        padding: 16px;
+        font-size: 0.95rem;
+        line-height: 1.4;
+      }
+    </style>
+  </head>
+  <body>
+    <header
+      style="background: #1e3a8a; color: white; padding: 25px 30px; display: flex; align-items: center;"
+    >
+      <img
+        src="https://images.seeklogo.com/logo-png/24/1/sena-logo-png_seeklogo-242896.png"
+        alt="Logo SENA"
+        style="height: 70px; margin-right: 20px; border-radius: 8px;"
+      />
+      <h1 style="flex: 1; text-align: center; font-size: 2rem; margin: 0;">
+        Estilos de Vida Saludable en un Ingeniero de Sistemas o Programador
+      </h1>
+    </header>
+
+    <main class="grid">
+      <div class="card">
+        <img
+          src="https://copilot.microsoft.com/th/id/BCO.f78dba39-f5b8-45e8-b1cc-8052f47c2345.png"
+          alt="Necesidades Energéticas"
+        />
+        <h3>Necesidades energéticas</h3>
+        <p>
+          Dependen de la edad, sexo, peso y actividad física. En trabajos de
+          oficina como programación, la energía es vital para concentración y
+          rendimiento.
+        </p>
+      </div>
+
+      <div class="card">
+        <img
+          src="https://copilot.microsoft.com/th/id/BCO.b94855fc-fd47-4200-a58b-707d34dec318.png"
+          alt="Calorías y Macronutrientes"
+        />
+        <h3>Calorías y Macronutrientes</h3>
+        <p>
+          Carbohidratos, proteínas y grasas aportan energía. Una dieta
+          balanceada ayuda a evitar subidas y bajones de energía durante el
+          trabajo.
+        </p>
+      </div>
+
+      <div class="card">
+        <img
+          src="https://copilot.microsoft.com/th/id/BCO.eae983af-5b26-465d-bb51-d03e175c2f37.png"
+          alt="Vitaminas y Minerales"
+        />
+        <h3>Vitaminas y Minerales</h3>
+        <p>
+          El consumo de frutas y verduras es esencial para mantener el sistema
+          inmune y la memoria activa en programadores.
+        </p>
+      </div>
+
+      <div class="card">
+        <img
+          src="https://copilot.microsoft.com/th/id/BCO.60350b29-5acc-43f9-a47c-eee33b375340.png"
+          alt="Hidratación"
+        />
+        <h3>Hidratación</h3>
+        <p>
+          Beber agua frecuentemente mejora la concentración y previene el
+          cansancio. Se recomienda mínimo 2 litros al día.
+        </p>
+      </div>
+
+      <div class="card">
+        <img
+          src="https://copilot.microsoft.com/th/id/BCO.2a525b41-5ad4-4a33-a51d-94e67a42b977.png"
+          alt="Hábitos saludables"
+        />
+        <h3>Hábitos saludables</h3>
+        <p>
+          Evitar el exceso de café y bebidas energéticas, ya que pueden alterar
+          el sueño y generar fatiga acumulada.
+        </p>
+      </div>
+
+      <div class="card">
+        <img
+          src="https://copilot.microsoft.com/th/id/BCO.cd600712-2080-463c-ac0e-a898e178f9ac.png"
+          alt="Ejercicio y Pausas Activas"
+        />
+        <h3>Ejercicio y Pausas Activas</h3>
+        <p>
+          Complementar la nutrición con pausas activas y ejercicio ayuda a
+          mejorar la postura y reducir el estrés.
+        </p>
+      </div>
+
+      <div class="card">
+        <img
+          src="https://copilot.microsoft.com/th/id/BCO.96bb9158-de4c-44a3-a647-63aec2d0351d.png"
+          alt="Descanso y Sueño"
+        />
+        <h3>Descanso y Sueño</h3>
+        <p>
+          Un buen descanso nocturno, entre 7–8 horas, es fundamental para la
+          recuperación mental y física.
+        </p>
+      </div>
+
+      <div class="card">
+        <img
+          src="https://copilot.microsoft.com/th/id/BCO.824bf054-0d93-4389-9af0-cce0574d8aa4.png"
+          alt="Balance integral"
+        />
+        <h3>Balance integral</h3>
+        <p>
+          Una correcta nutrición combinada con descanso, hidratación y hábitos
+          sanos asegura mayor productividad y bienestar.
+        </p>
+      </div>
+    </main>
+
+    <footer>
+      GA7-230101507-AA2-EV01 · Grupo GRD 54 · Eruin Rolando Pacheco Lineros ·
+      SENA 2025
+    </footer>
+  </body>
+</html>
